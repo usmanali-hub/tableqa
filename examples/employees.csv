@@ -1,0 +1,11 @@
+name,department,salary,hire_date,bonus
+Alice,Engineering,120000,2021-03-15,5000
+Bob,Engineering,95000,2022-07-01,3000
+Carol,Sales,80000,2020-01-20,8000
+Dave,Sales,75000,2023-02-10,
+Erin,Engineering,135000,2019-11-05,7000
+Frank,Support,60000,2021-09-13,1500
+Grace,Support,62000,2022-04-18,1500
+Heidi,Sales,88000,2021-06-30,6000
+Ivan,Engineering,110000,2024-01-08,
+Judy,Support,58000,2020-08-24,1000

@@ -1,0 +1,9 @@
+sku,warehouse,stock,price
+A-100,North,50,9.99
+A-101,North,0,19.99
+B-200,South,120,4.50
+B-201,South,35,4.50
+C-300,East,8,99.00
+C-301,East,64,49.50
+D-400,West,200,1.25
+D-401,West,15,12.75

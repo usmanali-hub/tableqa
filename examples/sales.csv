@@ -1,0 +1,13 @@
+region,product,units,revenue,sale_date
+North,Widget,10,1000.50,2026-01-05
+North,Gadget,5,750.25,2026-01-06
+South,Widget,20,2000.00,2026-01-07
+South,Gadget,3,450.00,2026-01-08
+East,Widget,7,700.00,2026-01-09
+East,Gadget,12,1800.00,2026-01-10
+West,Widget,15,1500.00,2026-01-11
+West,Gadget,9,1350.00,2026-01-12
+North,Widget,4,400.00,2026-02-01
+South,Widget,6,600.00,2026-02-02
+East,Gizmo,2,300.00,2026-02-03
+West,Gizmo,,250.00,2026-02-04
